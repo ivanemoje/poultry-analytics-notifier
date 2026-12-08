@@ -1,20 +1,20 @@
 {
-  "reportDate": "2026-12-07",
+  "reportDate": "2026-12-08",
   "latestEntry": {
-    "surveyDate": "2026-12-05",
+    "surveyDate": "2026-12-07",
     "latestsales": {
       "latestcategory": "CHICKEN",
-      "subcategory": "TRAYS",
+      "subcategory": "MANURE",
       "paymentmode": "AIRTEL_MOBILE_MONEY",
-      "amount": 420000,
-      "numtrays": 35,
+      "amount": 40000,
+      "numtrays": 0,
       "numanimals": 0,
       "comments": ""
     },
     "combined": {
-      "totalAmount": 172102843
+      "totalAmount": 173287843
     },
-    "submittedAt": "2026-12-05 05:20"
+    "submittedAt": "2026-12-07 10:36"
   },
   "batchStats": {
     "batch1": {
@@ -3642,6 +3642,42 @@
       "trays": 35,
       "eggs": null,
       "animals": 0
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 605000,
+      "payment": "AIRTEL_MOBILE_MONEY",
+      "category": "CHICKEN",
+      "comments": "55trays",
+      "submittedAt": "2026-12-07T07:35:48.154614+00:00",
+      "subcategory": "TRAYS_STARTER",
+      "trays": 0,
+      "eggs": null,
+      "animals": 0
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 540000,
+      "payment": "AIRTEL_MOBILE_MONEY",
+      "category": "CHICKEN",
+      "comments": "",
+      "submittedAt": "2026-12-07T07:35:48.664511+00:00",
+      "subcategory": "TRAYS",
+      "trays": 450,
+      "eggs": null,
+      "animals": 0
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 40000,
+      "payment": "AIRTEL_MOBILE_MONEY",
+      "category": "CHICKEN",
+      "comments": "",
+      "submittedAt": "2026-12-07T07:36:40.803381+00:00",
+      "subcategory": "MANURE",
+      "trays": 0,
+      "eggs": null,
+      "animals": 0
     }
   ],
   "expenseRecords": [
@@ -5332,6 +5368,54 @@
       "category": "CHICKEN",
       "payment": "MTN_MOBILE_MONEY",
       "submittedAt": "2026-11-27T19:19:45.835492+00:00"
+    },
+    {
+      "date": "2026-12-07",
+      "expense": "BROKEN_MAIZE",
+      "amount": 2560000,
+      "category": "CHICKEN",
+      "payment": "BANK",
+      "submittedAt": "2026-12-07T07:35:49.082814+00:00"
+    },
+    {
+      "date": "2026-12-07",
+      "expense": "MAIZE_BRAN",
+      "amount": 575000,
+      "category": "CHICKEN",
+      "payment": "BANK",
+      "submittedAt": "2026-12-07T07:35:49.508042+00:00"
+    },
+    {
+      "date": "2026-12-07",
+      "expense": "VITAMINS",
+      "amount": 174000,
+      "category": "CHICKEN",
+      "payment": "CASH",
+      "submittedAt": "2026-12-07T07:35:49.959739+00:00"
+    },
+    {
+      "date": "2026-12-07",
+      "expense": "TRANSPORT",
+      "amount": 140000,
+      "category": "CHICKEN",
+      "payment": "CASH",
+      "submittedAt": "2026-12-07T07:35:50.435633+00:00"
+    },
+    {
+      "date": "2026-12-07",
+      "expense": "FUEL",
+      "amount": 30000,
+      "category": "CHICKEN",
+      "payment": "CASH",
+      "submittedAt": "2026-12-07T07:35:50.935103+00:00"
+    },
+    {
+      "date": "2026-12-07",
+      "expense": "LIME",
+      "amount": 175000,
+      "category": "CHICKEN",
+      "payment": "CASH",
+      "submittedAt": "2026-12-07T07:35:51.421588+00:00"
     }
   ]
 }
