@@ -12,7 +12,7 @@
       "comments": "56trays "
     },
     "combined": {
-      "totalAmount": 179295169
+      "totalAmount": 182054600
     },
     "submittedAt": "2026-12-11 07:13"
   },
@@ -184,18 +184,6 @@
       "submittedAt": "2025-08-21T10:17:28.823310+00:00",
       "subcategory": "TRAYS",
       "trays": 14,
-      "eggs": null,
-      "animals": 0
-    },
-    {
-      "date": "2025-08-29",
-      "amount": 969,
-      "payment": "CASH",
-      "category": "CHICKEN",
-      "comments": "",
-      "submittedAt": "2025-08-29T09:53:50.758877+00:00",
-      "subcategory": "TRAYS",
-      "trays": 102,
       "eggs": null,
       "animals": 0
     },
@@ -2312,18 +2300,6 @@
       "animals": 0
     },
     {
-      "date": "2026-09-20",
-      "amount": 16000,
-      "payment": "AIRTEL_MOBILE_MONEY",
-      "category": "CHICKEN",
-      "comments": "20trays ",
-      "submittedAt": "2026-09-20T03:11:54.699962+00:00",
-      "subcategory": "TRAYS_STARTER",
-      "trays": 0,
-      "eggs": null,
-      "animals": 0
-    },
-    {
       "date": "2026-09-22",
       "amount": 571000,
       "payment": "AIRTEL_MOBILE_MONEY",
@@ -2944,18 +2920,6 @@
       "submittedAt": "2026-11-01T00:05:09.343227+00:00",
       "subcategory": "TRAYS_STARTER",
       "trays": 0,
-      "eggs": null,
-      "animals": 0
-    },
-    {
-      "date": "2026-11-01",
-      "amount": 0,
-      "payment": "MTN_MOBILE_MONEY",
-      "category": "CHICKEN",
-      "comments": "Ivan",
-      "submittedAt": "2026-11-01T00:06:45.140032+00:00",
-      "subcategory": "TRAYS",
-      "trays": 2,
       "eggs": null,
       "animals": 0
     },
@@ -3633,6 +3597,18 @@
     },
     {
       "date": "2026-12-13",
+      "amount": 969000,
+      "payment": "CASH",
+      "category": "CHICKEN",
+      "comments": "*Corrected from 969 to 969000",
+      "submittedAt": "2025-08-29T09:53:50.758877+00:00",
+      "subcategory": "TRAYS",
+      "trays": 102,
+      "eggs": null,
+      "animals": 0
+    },
+    {
+      "date": "2026-12-13",
       "amount": 110000,
       "payment": "AIRTEL_MOBILE_MONEY",
       "category": "CHICKEN",
@@ -3645,7 +3621,7 @@
     },
     {
       "date": "2026-12-13",
-      "amount": 54900,
+      "amount": 549000,
       "payment": "AIRTEL_MOBILE_MONEY",
       "category": "CHICKEN",
       "comments": "Batch 3 has 3trays in it *Corrected by Ivan",
@@ -3657,7 +3633,7 @@
     },
     {
       "date": "2026-12-13",
-      "amount": 58900,
+      "amount": 589000,
       "payment": "AIRTEL_MOBILE_MONEY",
       "category": "CHICKEN",
       "comments": "8trays for batch 3 *Corrected by Ivan",
@@ -3693,10 +3669,10 @@
     },
     {
       "date": "2026-12-13",
-      "amount": 56400,
+      "amount": 564000,
       "payment": "AIRTEL_MOBILE_MONEY",
       "category": "CHICKEN",
-      "comments": "*Corrected from 564 to 56400",
+      "comments": "*Corrected from 564 to 564000",
       "submittedAt": "2026-09-16T02:38:55.383479+00:00",
       "subcategory": "TRAYS",
       "trays": 50,
@@ -3705,7 +3681,19 @@
     },
     {
       "date": "2026-12-13",
-      "amount": 10400,
+      "amount": 160000,
+      "payment": "AIRTEL_MOBILE_MONEY",
+      "category": "CHICKEN",
+      "comments": "20trays",
+      "submittedAt": "2026-09-20T03:11:54.699962+00:00",
+      "subcategory": "TRAYS_STARTER",
+      "trays": 0,
+      "eggs": null,
+      "animals": 0
+    },
+    {
+      "date": "2026-12-13",
+      "amount": 104000,
       "payment": "AIRTEL_MOBILE_MONEY",
       "category": "CHICKEN",
       "comments": "*Corrected from 104 from 104000",
@@ -3736,6 +3724,18 @@
       "submittedAt": "2026-10-24T03:08:29.717672+00:00",
       "subcategory": "TRAYS",
       "trays": 45,
+      "eggs": null,
+      "animals": 0
+    },
+    {
+      "date": "2026-12-13",
+      "amount": 22000,
+      "payment": "AIRTEL_MOBILE_MONEY",
+      "category": "CHICKEN",
+      "comments": "Ivan took trays - paid later by MM",
+      "submittedAt": "2026-11-01T00:06:45.140032+00:00",
+      "subcategory": "TRAYS",
+      "trays": 2,
       "eggs": null,
       "animals": 0
     },
@@ -4120,14 +4120,6 @@
       "category": "CHICKEN",
       "payment": "CASH",
       "submittedAt": "2026-02-11T20:55:07.185729+00:00"
-    },
-    {
-      "date": "2026-02-11",
-      "expense": "DEWORMER",
-      "amount": 25,
-      "category": "CHICKEN",
-      "payment": "CASH",
-      "submittedAt": "2026-02-11T20:55:08.636370+00:00"
     },
     {
       "date": "2026-02-11",
@@ -4752,14 +4744,6 @@
       "category": "CHICKEN",
       "payment": "CASH",
       "submittedAt": "2026-06-26T07:31:31.733812+00:00"
-    },
-    {
-      "date": "2026-06-26",
-      "expense": "VACCINE",
-      "amount": 15,
-      "category": "CHICKEN",
-      "payment": "CASH",
-      "submittedAt": "2026-06-26T07:32:43.048844+00:00"
     },
     {
       "date": "2026-06-26",
@@ -5488,6 +5472,22 @@
       "category": "CHICKEN",
       "payment": "CASH",
       "submittedAt": "2026-12-07T07:35:51.421588+00:00"
+    },
+    {
+      "date": "2026-12-13",
+      "expense": "DEWORMER",
+      "amount": 25000,
+      "category": "CHICKEN",
+      "payment": "CASH",
+      "submittedAt": "2026-02-11T20:55:08.636370+00:00"
+    },
+    {
+      "date": "2026-12-13",
+      "expense": "VACCINE",
+      "amount": 15000,
+      "category": "CHICKEN",
+      "payment": "CASH",
+      "submittedAt": "2026-06-26T07:32:43.048844+00:00"
     }
   ]
 }
