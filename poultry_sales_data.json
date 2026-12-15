@@ -1,20 +1,20 @@
 {
-  "reportDate": "2026-12-14",
+  "reportDate": "2026-12-15",
   "latestEntry": {
-    "surveyDate": "2026-12-13",
+    "surveyDate": "2026-12-15",
     "latestsales": {
       "latestcategory": "CHICKEN",
-      "subcategory": "TRAYS_DAMAGE",
+      "subcategory": "TRAYS_STARTER",
       "paymentmode": "AIRTEL_MOBILE_MONEY",
-      "amount": 14000,
+      "amount": 667000,
       "numtrays": 0,
       "numanimals": 0,
-      "comments": ""
+      "comments": "58trays"
     },
     "combined": {
-      "totalAmount": 183240100
+      "totalAmount": 184411100
     },
-    "submittedAt": "2026-12-13 19:18"
+    "submittedAt": "2026-12-15 05:35"
   },
   "batchStats": {
     "batch1": {
@@ -3783,6 +3783,30 @@
       "comments": "",
       "submittedAt": "2026-12-13T16:18:10.063745+00:00",
       "subcategory": "TRAYS_DAMAGE",
+      "trays": 0,
+      "eggs": null,
+      "animals": 0
+    },
+    {
+      "date": "2026-12-15",
+      "amount": 504000,
+      "payment": "AIRTEL_MOBILE_MONEY",
+      "category": "CHICKEN",
+      "comments": "",
+      "submittedAt": "2026-12-15T02:34:03.268850+00:00",
+      "subcategory": "TRAYS",
+      "trays": 42,
+      "eggs": null,
+      "animals": 0
+    },
+    {
+      "date": "2026-12-15",
+      "amount": 667000,
+      "payment": "AIRTEL_MOBILE_MONEY",
+      "category": "CHICKEN",
+      "comments": "58trays",
+      "submittedAt": "2026-12-15T02:35:15.719958+00:00",
+      "subcategory": "TRAYS_STARTER",
       "trays": 0,
       "eggs": null,
       "animals": 0
