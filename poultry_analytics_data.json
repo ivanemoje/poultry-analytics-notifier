@@ -1,7 +1,7 @@
 {
-  "reportDate": "2026-12-15",
+  "reportDate": "2026-12-16",
   "latestEntry": {
-    "surveyDate": "2026-12-15",
+    "surveyDate": "2026-12-16",
     "batch1": {
       "trays": null,
       "eggs": null,
@@ -13,30 +13,30 @@
     },
     "batch2": {
       "trays": 24,
-      "eggs": 5,
-      "broken": 2,
+      "eggs": 0,
+      "broken": 0,
       "dead": 0,
       "feedGrams": 120,
-      "totalEggs": 725,
-      "layingPercentage": "70.6"
+      "totalEggs": 720,
+      "layingPercentage": "70.1"
     },
     "batch3": {
-      "trays": 10,
-      "eggs": 0,
+      "trays": 9,
+      "eggs": 1,
       "broken": 1,
       "dead": 0,
       "feedGrams": 120,
-      "totalEggs": 300,
-      "layingPercentage": "76.9"
+      "totalEggs": 271,
+      "layingPercentage": "69.5"
     },
     "batch4": {
-      "trays": 29,
-      "eggs": 21,
-      "broken": 2,
+      "trays": 28,
+      "eggs": 3,
+      "broken": 0,
       "dead": 0,
       "feedGrams": 120,
-      "totalEggs": 891,
-      "layingPercentage": "87.7"
+      "totalEggs": 843,
+      "layingPercentage": "83.0"
     },
     "batch5": {
       "trays": 0,
@@ -48,10 +48,10 @@
       "layingPercentage": null
     },
     "combined": {
-      "totalEggsEntry": 1916,
-      "layingPercentageDaily": "78.8"
+      "totalEggsEntry": 1834,
+      "layingPercentageDaily": "75.4"
     },
-    "submittedAt": "2026-12-15 05:33"
+    "submittedAt": "2026-12-16 05:10"
   },
   "overallTotals": {
     "batch1": {
@@ -61,20 +61,20 @@
       "dead": 1
     },
     "batch2": {
-      "trays": 10904,
+      "trays": 10928,
       "eggs": 19,
       "broken": 551,
       "dead": 9
     },
     "batch3": {
-      "trays": 2019,
-      "eggs": 5,
-      "broken": 200,
+      "trays": 2028,
+      "eggs": 6,
+      "broken": 201,
       "dead": 13
     },
     "batch4": {
-      "trays": 1783,
-      "eggs": 29,
+      "trays": 1812,
+      "eggs": 2,
       "broken": 119,
       "dead": 6
     },
@@ -85,30 +85,30 @@
       "dead": 5
     },
     "combined": {
-      "totalEggsAllRecords": 642395,
-      "totalTraysCalculated": 21413,
-      "remainingEggs": 5
+      "totalEggsAllRecords": 644229,
+      "totalTraysCalculated": 21474,
+      "remainingEggs": 9
     }
   },
   "recentTotals": {
-    "sevenDay": 12918,
-    "thirtyDay": 58366
+    "sevenDay": 12919,
+    "thirtyDay": 60200
   },
   "rollingAverages": {
     "yesterday": {
-      "average": 1882,
-      "trend": "✅"
+      "average": 1916,
+      "trend": "❌"
     },
     "threeDay": {
-      "average": 1882,
-      "trend": "✅"
+      "average": 1877,
+      "trend": "❌"
     },
     "sevenDay": {
       "average": 1845,
-      "trend": "✅"
+      "trend": "❌"
     },
     "thirtyDay": {
-      "average": 1823,
+      "average": 1824,
       "trend": "✅"
     }
   },
@@ -17414,6 +17414,36 @@
       "b4_trays": 29,
       "b4_eggs": 21,
       "b4_broken": 2,
+      "b4_dead": 0,
+      "b4_feedGrams": 120,
+      "b5_trays": 0,
+      "b5_eggs": 0,
+      "b5_broken": 0,
+      "b5_dead": 0,
+      "b5_feedGrams": 120
+    },
+    {
+      "date": "2026-12-16",
+      "submittedAt": "2026-12-16T02:10:07.926862+00:00",
+      "category": "chicken",
+      "b1_trays": null,
+      "b1_eggs": null,
+      "b1_broken": null,
+      "b1_dead": null,
+      "b1_feedGrams": null,
+      "b2_trays": 24,
+      "b2_eggs": 0,
+      "b2_broken": 0,
+      "b2_dead": 0,
+      "b2_feedGrams": 120,
+      "b3_trays": 9,
+      "b3_eggs": 1,
+      "b3_broken": 1,
+      "b3_dead": 0,
+      "b3_feedGrams": 120,
+      "b4_trays": 28,
+      "b4_eggs": 3,
+      "b4_broken": 0,
       "b4_dead": 0,
       "b4_feedGrams": 120,
       "b5_trays": 0,
