@@ -1,5 +1,5 @@
 {
-  "reportDate": "2026-12-22",
+  "reportDate": "2026-12-23",
   "latestEntry": {
     "surveyDate": "2026-12-22",
     "batch1": {
@@ -91,25 +91,25 @@
     }
   },
   "recentTotals": {
-    "sevenDay": 13581,
-    "thirtyDay": 59505
+    "sevenDay": 11747,
+    "thirtyDay": 57751
   },
   "rollingAverages": {
     "yesterday": {
-      "average": 1982,
+      "average": 1974,
       "trend": "❌"
     },
     "threeDay": {
-      "average": 1974,
-      "trend": "🔵"
+      "average": 1978,
+      "trend": "❌"
     },
     "sevenDay": {
-      "average": 1940,
-      "trend": "✅"
+      "average": 1957,
+      "trend": "❌"
     },
     "thirtyDay": {
-      "average": 1859,
-      "trend": "✅"
+      "average": 1862,
+      "trend": "❌"
     }
   },
   "batchStats": {
@@ -23252,12 +23252,108 @@
         "category": "CHICKEN",
         "payment": "CASH",
         "submittedAt": "2026-12-13T16:18:11.107828+00:00"
+      },
+      {
+        "date": "2026-12-22",
+        "expense": "GROWERS_CONCENTRATE",
+        "amount": 5424000,
+        "category": "CHICKEN",
+        "payment": "CASH",
+        "submittedAt": "2026-12-22T17:51:35.906652+00:00"
+      },
+      {
+        "date": "2026-12-22",
+        "expense": "MAIZE_BRAN",
+        "amount": 960000,
+        "category": "CHICKEN",
+        "payment": "CASH",
+        "submittedAt": "2026-12-22T17:51:36.314525+00:00"
+      },
+      {
+        "date": "2026-12-22",
+        "expense": "BROKEN_MAIZE",
+        "amount": 4000000,
+        "category": "CHICKEN",
+        "payment": "CASH",
+        "submittedAt": "2026-12-22T17:51:36.736704+00:00"
+      },
+      {
+        "date": "2026-12-22",
+        "expense": "BROKEN_MAIZE",
+        "amount": 1926000,
+        "category": "CHICKEN",
+        "payment": "CASH",
+        "submittedAt": "2026-12-22T17:51:37.172744+00:00"
+      },
+      {
+        "date": "2026-12-22",
+        "expense": "BROKEN_MAIZE",
+        "amount": 2100000,
+        "category": "CHICKEN",
+        "payment": "CASH",
+        "submittedAt": "2026-12-22T17:51:37.584970+00:00"
+      },
+      {
+        "date": "2026-12-22",
+        "expense": "LIME",
+        "amount": 75000,
+        "category": "CHICKEN",
+        "payment": "CASH",
+        "submittedAt": "2026-12-22T17:51:38.021721+00:00"
+      },
+      {
+        "date": "2026-12-22",
+        "expense": "TRANSPORT",
+        "amount": 170000,
+        "category": "CHICKEN",
+        "payment": "CASH",
+        "submittedAt": "2026-12-22T17:51:38.409575+00:00"
+      },
+      {
+        "date": "2026-12-22",
+        "expense": "COFFEE_HUSKS",
+        "amount": 260000,
+        "category": "CHICKEN",
+        "payment": "CASH",
+        "submittedAt": "2026-12-22T17:51:38.890584+00:00"
+      },
+      {
+        "date": "2026-12-22",
+        "expense": "LIME",
+        "amount": 225000,
+        "category": "CHICKEN",
+        "payment": "CASH",
+        "submittedAt": "2026-12-22T17:51:39.289772+00:00"
+      },
+      {
+        "date": "2026-12-22",
+        "expense": "TRANSPORT",
+        "amount": 170000,
+        "category": "CHICKEN",
+        "payment": "CASH",
+        "submittedAt": "2026-12-22T17:51:39.723490+00:00"
+      },
+      {
+        "date": "2026-12-22",
+        "expense": "LAYERS_CONCENTRATE",
+        "amount": 5500000,
+        "category": "CHICKEN",
+        "payment": "MTN_MOBILE_MONEY",
+        "submittedAt": "2026-12-22T17:51:40.157842+00:00"
+      },
+      {
+        "date": "2026-12-22",
+        "expense": "DEWORMER",
+        "amount": 50000,
+        "category": "CHICKEN",
+        "payment": "CASH",
+        "submittedAt": "2026-12-22T17:51:40.596773+00:00"
       }
     ],
     "expenseSource": "ona",
     "totalRevenue": 188045100,
-    "totalPoultryExpenses": 166268000,
-    "netPoultryIncome": 21777100,
+    "totalPoultryExpenses": 187128000,
+    "netPoultryIncome": 917100,
     "recentRevenue": {
       "throughDate": "2026-12-21",
       "last7Days": 4805000,
