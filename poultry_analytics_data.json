@@ -1,7 +1,7 @@
 {
-  "reportDate": "2026-12-24",
+  "reportDate": "2026-12-25",
   "latestEntry": {
-    "surveyDate": "2026-12-24",
+    "surveyDate": "2026-12-25",
     "batch1": {
       "trays": null,
       "eggs": null,
@@ -12,46 +12,46 @@
       "layingPercentage": null
     },
     "batch2": {
-      "trays": 24,
-      "eggs": 0,
-      "broken": 1,
+      "trays": 25,
+      "eggs": 1,
+      "broken": 3,
       "dead": 0,
       "feedGrams": 120,
-      "totalEggs": 720,
-      "layingPercentage": "70.1"
+      "totalEggs": 751,
+      "layingPercentage": "73.1"
     },
     "batch3": {
       "trays": 10,
-      "eggs": 20,
+      "eggs": 7,
       "broken": 0,
       "dead": 0,
       "feedGrams": 120,
-      "totalEggs": 320,
-      "layingPercentage": "82.1"
+      "totalEggs": 307,
+      "layingPercentage": "78.7"
     },
     "batch4": {
       "trays": 30,
-      "eggs": 20,
+      "eggs": 22,
       "broken": 0,
       "dead": 0,
       "feedGrams": 120,
-      "totalEggs": 920,
-      "layingPercentage": "90.6"
+      "totalEggs": 922,
+      "layingPercentage": "90.7"
     },
     "batch5": {
       "trays": 0,
       "eggs": 0,
       "broken": 0,
       "dead": 0,
-      "feedGrams": 120,
+      "feedGrams": 50,
       "totalEggs": 0,
       "layingPercentage": null
     },
     "combined": {
-      "totalEggsEntry": 1960,
-      "layingPercentageDaily": "80.6"
+      "totalEggsEntry": 1980,
+      "layingPercentageDaily": "81.4"
     },
-    "submittedAt": "2026-12-24 05:11"
+    "submittedAt": "2026-12-25 04:36"
   },
   "overallTotals": {
     "batch1": {
@@ -61,20 +61,20 @@
       "dead": 1
     },
     "batch2": {
-      "trays": 11124,
-      "eggs": 28,
-      "broken": 565,
+      "trays": 11149,
+      "eggs": 29,
+      "broken": 568,
       "dead": 9
     },
     "batch3": {
-      "trays": 2110,
-      "eggs": 20,
+      "trays": 2120,
+      "eggs": 27,
       "broken": 207,
       "dead": 13
     },
     "batch4": {
-      "trays": 2055,
-      "eggs": 11,
+      "trays": 2086,
+      "eggs": 3,
       "broken": 127,
       "dead": 6
     },
@@ -85,30 +85,30 @@
       "dead": 5
     },
     "combined": {
-      "totalEggsAllRecords": 659891,
-      "totalTraysCalculated": 21996,
+      "totalEggsAllRecords": 661871,
+      "totalTraysCalculated": 22062,
       "remainingEggs": 11
     }
   },
   "recentTotals": {
-    "sevenDay": 13749,
-    "thirtyDay": 61666
+    "sevenDay": 13759,
+    "thirtyDay": 60036
   },
   "rollingAverages": {
     "yesterday": {
-      "average": 1955,
+      "average": 1960,
       "trend": "✅"
     },
     "threeDay": {
-      "average": 1963,
-      "trend": "❌"
+      "average": 1965,
+      "trend": "✅"
     },
     "sevenDay": {
-      "average": 1964,
-      "trend": "❌"
+      "average": 1965,
+      "trend": "✅"
     },
     "thirtyDay": {
-      "average": 1868,
+      "average": 1876,
       "trend": "✅"
     }
   },
@@ -17691,6 +17691,36 @@
       "b5_broken": 0,
       "b5_dead": 0,
       "b5_feedGrams": 120
+    },
+    {
+      "date": "2026-12-25",
+      "submittedAt": "2026-12-25T01:36:56.019782+00:00",
+      "category": "chicken",
+      "b1_trays": null,
+      "b1_eggs": null,
+      "b1_broken": null,
+      "b1_dead": null,
+      "b1_feedGrams": null,
+      "b2_trays": 25,
+      "b2_eggs": 1,
+      "b2_broken": 3,
+      "b2_dead": 0,
+      "b2_feedGrams": 120,
+      "b3_trays": 10,
+      "b3_eggs": 7,
+      "b3_broken": 0,
+      "b3_dead": 0,
+      "b3_feedGrams": 120,
+      "b4_trays": 30,
+      "b4_eggs": 22,
+      "b4_broken": 0,
+      "b4_dead": 0,
+      "b4_feedGrams": 120,
+      "b5_trays": 0,
+      "b5_eggs": 0,
+      "b5_broken": 0,
+      "b5_dead": 0,
+      "b5_feedGrams": 50
     }
   ],
   "financials": {
@@ -21582,6 +21612,30 @@
         "trays": 10,
         "eggs": null,
         "animals": 0
+      },
+      {
+        "date": "2026-12-25",
+        "amount": 1440000,
+        "payment": "AIRTEL_MOBILE_MONEY",
+        "category": "CHICKEN",
+        "comments": "",
+        "submittedAt": "2026-12-25T01:38:23.403372+00:00",
+        "subcategory": "TRAYS",
+        "trays": 120,
+        "eggs": null,
+        "animals": 0
+      },
+      {
+        "date": "2026-12-25",
+        "amount": 701500,
+        "payment": "AIRTEL_MOBILE_MONEY",
+        "category": "CHICKEN",
+        "comments": "61trays",
+        "submittedAt": "2026-12-25T01:39:41.524963+00:00",
+        "subcategory": "TRAYS_STARTER",
+        "trays": 0,
+        "eggs": null,
+        "animals": 0
       }
     ],
     "expenseRecords": [
@@ -23435,24 +23489,24 @@
       }
     ],
     "expenseSource": "ona",
-    "totalRevenue": 188866600,
+    "totalRevenue": 191008100,
     "totalPoultryExpenses": 187128000,
-    "netPoultryIncome": 1738600,
+    "netPoultryIncome": 3880100,
     "recentRevenue": {
-      "throughDate": "2026-12-23",
-      "last7Days": 4455500,
-      "last30Days": 25783500,
-      "last90Days": 60800700
+      "throughDate": "2026-12-25",
+      "last7Days": 4770000,
+      "last30Days": 26874000,
+      "last90Days": 62323200
     },
     "latestSale": {
-      "date": "2026-12-23",
-      "amount": 120000,
+      "date": "2026-12-25",
+      "amount": 701500,
       "payment": "AIRTEL_MOBILE_MONEY",
       "category": "CHICKEN",
-      "comments": "",
-      "submittedAt": "2026-12-23T18:19:47.692867+00:00",
-      "subcategory": "TRAYS",
-      "trays": 10,
+      "comments": "61trays",
+      "submittedAt": "2026-12-25T01:39:41.524963+00:00",
+      "subcategory": "TRAYS_STARTER",
+      "trays": 0,
       "eggs": null,
       "animals": 0
     }
