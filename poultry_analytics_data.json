@@ -1,5 +1,5 @@
 {
-  "reportDate": "2026-12-25",
+  "reportDate": "2026-12-26",
   "latestEntry": {
     "surveyDate": "2026-12-25",
     "batch1": {
@@ -91,25 +91,25 @@
     }
   },
   "recentTotals": {
-    "sevenDay": 13759,
-    "thirtyDay": 60036
+    "sevenDay": 11817,
+    "thirtyDay": 58193
   },
   "rollingAverages": {
     "yesterday": {
-      "average": 1960,
-      "trend": "✅"
+      "average": 1980,
+      "trend": "❌"
     },
     "threeDay": {
-      "average": 1965,
-      "trend": "✅"
+      "average": 1970,
+      "trend": "❌"
     },
     "sevenDay": {
-      "average": 1965,
-      "trend": "✅"
+      "average": 1969,
+      "trend": "❌"
     },
     "thirtyDay": {
-      "average": 1876,
-      "trend": "✅"
+      "average": 1877,
+      "trend": "❌"
     }
   },
   "batchStats": {
