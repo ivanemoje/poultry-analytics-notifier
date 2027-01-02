@@ -1,7 +1,7 @@
 {
-  "reportDate": "2027-01-01",
+  "reportDate": "2027-01-02",
   "latestEntry": {
-    "surveyDate": "2026-12-31",
+    "surveyDate": "2027-01-02",
     "batch1": {
       "trays": null,
       "eggs": null,
@@ -12,22 +12,22 @@
       "layingPercentage": null
     },
     "batch2": {
-      "trays": 25,
-      "eggs": 12,
-      "broken": 0,
+      "trays": 24,
+      "eggs": 7,
+      "broken": 2,
       "dead": 0,
       "feedGrams": 120,
-      "totalEggs": 762,
-      "layingPercentage": "74.2"
+      "totalEggs": 727,
+      "layingPercentage": "70.8"
     },
     "batch3": {
-      "trays": 10,
-      "eggs": 7,
-      "broken": 0,
+      "trays": 11,
+      "eggs": 0,
+      "broken": 2,
       "dead": 0,
       "feedGrams": 120,
-      "totalEggs": 307,
-      "layingPercentage": "78.7"
+      "totalEggs": 330,
+      "layingPercentage": "84.6"
     },
     "batch4": {
       "trays": 31,
@@ -48,10 +48,10 @@
       "layingPercentage": null
     },
     "combined": {
-      "totalEggsEntry": 1999,
-      "layingPercentageDaily": "82.2"
+      "totalEggsEntry": 1987,
+      "layingPercentageDaily": "81.7"
     },
-    "submittedAt": "2026-12-31 05:14"
+    "submittedAt": "2027-01-02 05:08"
   },
   "overallTotals": {
     "batch1": {
@@ -61,19 +61,19 @@
       "dead": 1
     },
     "batch2": {
-      "trays": 11299,
-      "eggs": 14,
-      "broken": 571,
+      "trays": 11346,
+      "eggs": 28,
+      "broken": 573,
       "dead": 9
     },
     "batch3": {
-      "trays": 2183,
+      "trays": 2204,
       "eggs": 26,
-      "broken": 208,
+      "broken": 210,
       "dead": 13
     },
     "batch4": {
-      "trays": 2271,
+      "trays": 2333,
       "eggs": 16,
       "broken": 129,
       "dead": 6
@@ -85,31 +85,31 @@
       "dead": 5
     },
     "combined": {
-      "totalEggsAllRecords": 673808,
-      "totalTraysCalculated": 22460,
-      "remainingEggs": 8
+      "totalEggsAllRecords": 677722,
+      "totalTraysCalculated": 22590,
+      "remainingEggs": 22
     }
   },
   "recentTotals": {
-    "sevenDay": 11937,
-    "thirtyDay": 55391
+    "sevenDay": 13897,
+    "thirtyDay": 57441
   },
   "rollingAverages": {
     "yesterday": {
-      "average": 1999,
-      "trend": "❌"
+      "average": 1927,
+      "trend": "✅"
     },
     "threeDay": {
-      "average": 2002,
-      "trend": "❌"
+      "average": 1971,
+      "trend": "✅"
     },
     "sevenDay": {
-      "average": 1989,
-      "trend": "❌"
+      "average": 1985,
+      "trend": "✅"
     },
     "thirtyDay": {
-      "average": 1910,
-      "trend": "❌"
+      "average": 1914,
+      "trend": "✅"
     }
   },
   "batchStats": {
@@ -17901,6 +17901,66 @@
       "b5_broken": 0,
       "b5_dead": 0,
       "b5_feedGrams": 60
+    },
+    {
+      "date": "2027-01-01",
+      "submittedAt": "2027-01-01T03:00:19.557436+00:00",
+      "category": "chicken",
+      "b1_trays": null,
+      "b1_eggs": null,
+      "b1_broken": null,
+      "b1_dead": null,
+      "b1_feedGrams": null,
+      "b2_trays": 23,
+      "b2_eggs": 7,
+      "b2_broken": 0,
+      "b2_dead": 0,
+      "b2_feedGrams": 120,
+      "b3_trays": 10,
+      "b3_eggs": 0,
+      "b3_broken": 0,
+      "b3_dead": 0,
+      "b3_feedGrams": 120,
+      "b4_trays": 31,
+      "b4_eggs": 0,
+      "b4_broken": 0,
+      "b4_dead": 0,
+      "b4_feedGrams": 120,
+      "b5_trays": 0,
+      "b5_eggs": 0,
+      "b5_broken": 0,
+      "b5_dead": 0,
+      "b5_feedGrams": 60
+    },
+    {
+      "date": "2027-01-02",
+      "submittedAt": "2027-01-02T02:08:07.822387+00:00",
+      "category": "chicken",
+      "b1_trays": null,
+      "b1_eggs": null,
+      "b1_broken": null,
+      "b1_dead": null,
+      "b1_feedGrams": null,
+      "b2_trays": 24,
+      "b2_eggs": 7,
+      "b2_broken": 2,
+      "b2_dead": 0,
+      "b2_feedGrams": 120,
+      "b3_trays": 11,
+      "b3_eggs": 0,
+      "b3_broken": 2,
+      "b3_dead": 0,
+      "b3_feedGrams": 120,
+      "b4_trays": 31,
+      "b4_eggs": 0,
+      "b4_broken": 0,
+      "b4_dead": 0,
+      "b4_feedGrams": 120,
+      "b5_trays": 0,
+      "b5_eggs": 0,
+      "b5_broken": 0,
+      "b5_dead": 0,
+      "b5_feedGrams": 60
     }
   ],
   "financials": {
@@ -21864,6 +21924,42 @@
         "trays": 120,
         "eggs": null,
         "animals": 0
+      },
+      {
+        "date": "2027-01-01",
+        "amount": 702000,
+        "payment": "AIRTEL_MOBILE_MONEY",
+        "category": "CHICKEN",
+        "comments": "",
+        "submittedAt": "2027-01-01T03:01:22.232046+00:00",
+        "subcategory": "TRAYS",
+        "trays": 60,
+        "eggs": null,
+        "animals": 0
+      },
+      {
+        "date": "2027-01-01",
+        "amount": 632500,
+        "payment": "AIRTEL_MOBILE_MONEY",
+        "category": "CHICKEN",
+        "comments": "55trays ",
+        "submittedAt": "2027-01-01T03:02:32.288019+00:00",
+        "subcategory": "TRAYS_STARTER",
+        "trays": 0,
+        "eggs": null,
+        "animals": 0
+      },
+      {
+        "date": "2027-01-01",
+        "amount": 7000,
+        "payment": "AIRTEL_MOBILE_MONEY",
+        "category": "CHICKEN",
+        "comments": "",
+        "submittedAt": "2027-01-01T03:04:47.846736+00:00",
+        "subcategory": "TRAYS_DAMAGE",
+        "trays": 0,
+        "eggs": null,
+        "animals": 0
       }
     ],
     "expenseRecords": [
@@ -23717,24 +23813,24 @@
       }
     ],
     "expenseSource": "ona",
-    "totalRevenue": 194884600,
+    "totalRevenue": 196226100,
     "totalPoultryExpenses": 187128000,
-    "netPoultryIncome": 7756600,
+    "netPoultryIncome": 9098100,
     "recentRevenue": {
-      "throughDate": "2026-12-31",
-      "last7Days": 6018000,
-      "last30Days": 26069500,
-      "last90Days": 63111100
+      "throughDate": "2027-01-01",
+      "last7Days": 5218000,
+      "last30Days": 27411000,
+      "last90Days": 64452600
     },
     "latestSale": {
-      "date": "2026-12-31",
-      "amount": 1440000,
-      "payment": "MTN_MOBILE_MONEY",
+      "date": "2027-01-01",
+      "amount": 7000,
+      "payment": "AIRTEL_MOBILE_MONEY",
       "category": "CHICKEN",
       "comments": "",
-      "submittedAt": "2026-12-30T21:30:56.719194+00:00",
-      "subcategory": "TRAYS",
-      "trays": 120,
+      "submittedAt": "2027-01-01T03:04:47.846736+00:00",
+      "subcategory": "TRAYS_DAMAGE",
+      "trays": 0,
       "eggs": null,
       "animals": 0
     }
